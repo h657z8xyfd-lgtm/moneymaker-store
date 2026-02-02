@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Tools Store | Templates, Guides & More</title>
+    <meta name="description" content="Premium digital templates, spreadsheets, and guides. Instant download. Pay with Bitcoin.">
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #0a0a0a;
+            color: #e5e5e5;
+            line-height: 1.6;
+        }
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+        
+        header {
+            padding: 60px 0 40px;
+            text-align: center;
+            border-bottom: 1px solid #222;
+        }
+        .logo { font-size: 1.5rem; font-weight: 700; color: #fff; margin-bottom: 10px; }
+        .tagline { color: #888; font-size: 1.1rem; }
+        .btc-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #f7931a 0%, #ffab40 100%);
+            color: #000;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-top: 15px;
+        }
+        
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 25px;
+            padding: 50px 0;
+        }
+        .product-card {
+            background: #141414;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid #222;
+            transition: transform 0.2s, border-color 0.2s;
+        }
+        .product-card:hover {
+            transform: translateY(-4px);
+            border-color: #333;
+        }
+        .product-image {
+            height: 180px;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+        }
+        .product-info { padding: 20px; }
+        .product-category {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #f7931a;
+            margin-bottom: 8px;
+        }
+        .product-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: #fff;
+            margin-bottom: 10px;
+        }
+        .product-desc {
+            font-size: 0.9rem;
+            color: #888;
+            margin-bottom: 20px;
+        }
+        .product-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .price {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: #fff;
+        }
+        .price span { font-size: 0.9rem; color: #666; font-weight: 400; }
+        .buy-btn {
+            background: #f7931a;
+            color: #000;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.2s;
+            text-decoration: none;
+        }
+        .buy-btn:hover { background: #ffab40; }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            padding: 50px 0;
+            border-top: 1px solid #222;
+            text-align: center;
+        }
+        .feature-icon { font-size: 2rem; margin-bottom: 15px; }
+        .feature-title { font-weight: 600; margin-bottom: 8px; color: #fff; }
+        .feature-desc { font-size: 0.9rem; color: #666; }
+        
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            border-top: 1px solid #222;
+            color: #555;
+            font-size: 0.85rem;
+        }
+        
+        @media (max-width: 768px) {
+            .features { grid-template-columns: 1fr; gap: 20px; }
+            .products { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">MoneyMaker Digital</div>
+            <p class="tagline">Premium templates & tools. Instant download.</p>
+            <div class="btc-badge">₿ Bitcoin Accepted</div>
+        </div>
+    </header>
+    
+    <main class="container">
+        <section class="products">
+            <div class="product-card">
+                <div class="product-image">📊</div>
+                <div class="product-info">
+                    <div class="product-category">Notion Template</div>
+                    <h3 class="product-title">Business Command Center</h3>
+                    <p class="product-desc">All-in-one dashboard: CRM, projects, finances, and team management. Ready to use in 5 minutes.</p>
+                    <div class="product-footer">
+                        <div class="price">$29 <span>USD</span></div>
+                        <a href="https://commerce.coinbase.com/checkout/942bf88c-f3b0-438f-9c32-6cf906e91aa8" class="buy-btn">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <div class="product-image">💰</div>
+                <div class="product-info">
+                    <div class="product-category">Spreadsheet</div>
+                    <h3 class="product-title">Complete Financial Tracker</h3>
+                    <p class="product-desc">Budget, expenses, investments, and net worth — all in one automated spreadsheet. Works in Excel & Google Sheets.</p>
+                    <div class="product-footer">
+                        <div class="price">$19 <span>USD</span></div>
+                        <a href="https://commerce.coinbase.com/checkout/eb654aa6-38f2-4a69-9af8-bf280e26ddba" class="buy-btn">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <div class="product-image">₿</div>
+                <div class="product-info">
+                    <div class="product-category">Guide</div>
+                    <h3 class="product-title">Bitcoin Self-Custody Guide</h3>
+                    <p class="product-desc">Step-by-step guide to securing your Bitcoin. Hardware wallets, backups, inheritance planning. 40+ pages.</p>
+                    <div class="product-footer">
+                        <div class="price">$15 <span>USD</span></div>
+                        <a href="https://commerce.coinbase.com/checkout/cadc4053-b70c-40d4-a0cf-e53e43a0257d" class="buy-btn">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <div class="product-image">🚀</div>
+                <div class="product-info">
+                    <div class="product-category">Bundle</div>
+                    <h3 class="product-title">Freelancer Starter Kit</h3>
+                    <p class="product-desc">Invoice templates, contract templates, project tracker, and client CRM. Everything to run your freelance business.</p>
+                    <div class="product-footer">
+                        <div class="price">$39 <span>USD</span></div>
+                        <a href="https://commerce.coinbase.com/checkout/b05ebe3b-bf5f-40ec-b48a-62e9d64ed564" class="buy-btn">Buy Now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="features">
+            <div>
+                <div class="feature-icon">⚡</div>
+                <div class="feature-title">Instant Download</div>
+                <div class="feature-desc">Get your files immediately after payment</div>
+            </div>
+            <div>
+                <div class="feature-icon">₿</div>
+                <div class="feature-title">Pay with Bitcoin</div>
+                <div class="feature-desc">Lightning-fast crypto payments accepted</div>
+            </div>
+            <div>
+                <div class="feature-icon">🔄</div>
+                <div class="feature-title">Free Updates</div>
+                <div class="feature-desc">Lifetime access to future improvements</div>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <div class="container">
+            <p>© 2026 MoneyMaker Digital. All products delivered digitally.</p>
+        </div>
+    </footer>
+</body>
+</html>

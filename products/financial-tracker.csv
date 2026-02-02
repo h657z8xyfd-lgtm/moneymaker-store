@@ -1,0 +1,89 @@
+COMPLETE FINANCIAL TRACKER - INSTRUCTIONS
+"This file contains the data structure. Import to Excel or Google Sheets, then add formulas."
+"For full formatted version with formulas and charts, purchase includes .xlsx file"
+
+---DASHBOARD TAB---
+Metric,Current Month,Previous Month,YTD
+Total Income,$0,$0,$0
+Total Expenses,$0,$0,$0
+Net Cash Flow,$0,$0,$0
+Savings Rate,0%,0%,0%
+Net Worth,$0,$0,$0
+
+---INCOME TAB---
+Date,Source,Category,Amount,Notes
+2026-01-01,Example Employer,Salary,$0,Monthly paycheck
+2026-01-15,Example Client,Freelance,$0,Project payment
+,,,Total:,=SUM(D:D)
+
+Categories: Salary|Freelance|Business|Investments|Rental|Other
+
+---EXPENSES TAB---
+Date,Merchant,Category,Amount,Payment Method,Notes
+2026-01-01,Example Store,Groceries,$0,Credit Card,Weekly groceries
+2026-01-02,Example Landlord,Housing,$0,Bank Transfer,Monthly rent
+,,,Total:,=SUM(D:D),
+
+Categories: Housing|Utilities|Groceries|Transportation|Insurance|Healthcare|Entertainment|Dining|Shopping|Subscriptions|Personal|Education|Debt Payments|Other
+
+---BUDGET TAB---
+Category,Monthly Budget,Actual Spent,Remaining,Status
+Housing,$0,$0,$0,=IF(D2>0"Under""Over")
+Utilities,$0,$0,$0,
+Groceries,$0,$0,$0,
+Transportation,$0,$0,$0,
+Insurance,$0,$0,$0,
+Healthcare,$0,$0,$0,
+Entertainment,$0,$0,$0,
+Dining,$0,$0,$0,
+Shopping,$0,$0,$0,
+Subscriptions,$0,$0,$0,
+Personal,$0,$0,$0,
+Savings,$0,$0,$0,
+TOTAL,$0,$0,$0,
+
+---INVESTMENTS TAB---
+Asset,Type,Shares/Units,Cost Basis,Current Price,Current Value,Gain/Loss,Gain %
+Example Stock,Stock,0,$0,$0,$0,$0,0%
+Example ETF,ETF,0,$0,$0,$0,$0,0%
+Bitcoin,Crypto,0,$0,$0,$0,$0,0%
+,,,TOTAL:,,$0,$0,
+
+---NET WORTH TAB---
+ASSETS
+Category,Description,Value
+Cash,Checking Account,$0
+Cash,Savings Account,$0
+Investments,Brokerage,$0
+Investments,Retirement (401k/IRA),$0
+Investments,Crypto,$0
+Property,Home Value,$0
+Property,Vehicle,$0
+Other,Other Assets,$0
+,,TOTAL ASSETS:,$0
+
+LIABILITIES
+Category,Description,Balance,Interest Rate,Min Payment
+Mortgage,Home Loan,$0,0%,$0
+Auto Loan,Car Payment,$0,0%,$0
+Student Loans,Education,$0,0%,$0
+Credit Cards,Card 1,$0,0%,$0
+Other,Other Debt,$0,0%,$0
+,,TOTAL LIABILITIES:,$0,,
+
+NET WORTH:,=ASSETS-LIABILITIES,$0
+
+---MONTHLY TRACKING TAB---
+Month,Income,Expenses,Savings,Savings Rate,Net Worth
+Jan 2026,$0,$0,$0,0%,$0
+Feb 2026,$0,$0,$0,0%,$0
+Mar 2026,$0,$0,$0,0%,$0
+Apr 2026,$0,$0,$0,0%,$0
+May 2026,$0,$0,$0,0%,$0
+Jun 2026,$0,$0,$0,0%,$0
+Jul 2026,$0,$0,$0,0%,$0
+Aug 2026,$0,$0,$0,0%,$0
+Sep 2026,$0,$0,$0,0%,$0
+Oct 2026,$0,$0,$0,0%,$0
+Nov 2026,$0,$0,$0,0%,$0
+Dec 2026,$0,$0,$0,0%,$0
